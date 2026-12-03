@@ -1,10 +1,10 @@
 "use client"
 
 import { useEffect, useMemo, useReducer, useState } from "react"
-import { formatEta, planDispatch } from "@/lib/routing"
-import { initialState, reducer, type State } from "@/lib/store"
-import type { Incident, Point, Responder, Status } from "@/lib/types"
-import { INCIDENT_TYPES, PLACES, incidentType, nearestPlace } from "@/lib/venue"
+import { formatEta, planDispatch } from "@/mvp/lib/routing"
+import { initialState, reducer, type State } from "@/mvp/lib/store"
+import type { Incident, Point, Responder, Status } from "@/mvp/lib/types"
+import { INCIDENT_TYPES, PLACES, incidentType, nearestPlace } from "@/mvp/lib/venue"
 import { DEPT_COLOR, VenueMap } from "./VenueMap"
 
 const KEY = "relay-demo-v1"
@@ -207,7 +207,7 @@ function Compare({ plan, homeDept }: { plan: NonNullable<ReturnType<typeof planD
   )
 }
 
-function IncidentCard({ inc, roster, dispatch }: { inc: Incident; roster: Responder[]; dispatch: React.Dispatch<import("@/lib/store").Action> }) {
+function IncidentCard({ inc, roster, dispatch }: { inc: Incident; roster: Responder[]; dispatch: React.Dispatch<import("@/mvp/lib/store").Action> }) {
   const t = incidentType(inc.typeId)
   const name = (id: string) => roster.find((r) => r.id === id)
   return (
