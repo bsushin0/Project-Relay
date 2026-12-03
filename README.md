@@ -16,7 +16,7 @@ Everything stays in the browser. Nothing reaches a real person yet.
 ## What the desktop app does
 
 - **Events:** set up as many as you need, each with its own venue, roster, departments, qualifications and incident types. A sample stadium event loads the first time.
-- **Dispatch:** pick the incident type, tap the map, and Relay fills every role with a different available person, picking the combination where help arrives soonest. It shows what a department-only dispatch would have sent. Swap any pick before sending, and get a warning about a likely duplicate call.
+- **Dispatch:** pick the incident type, tap the map, and Relay fills every role with a different available person, picking the combination where help arrives soonest. It shows what a department-only dispatch would have sent. Swap any pick before sending, and Relay stops you from putting one person on two roles.
 - **Live calls:** timers, accept, on scene, can't take it and clear for each responder, send more help, notes, and close with an outcome. A decline puts the role back up to fill.
 - **Units board** with everyone's status at a glance.
 - **Roster:** search and filter, add and edit people with their post on the map, and import or export a CSV (merge or replace).
