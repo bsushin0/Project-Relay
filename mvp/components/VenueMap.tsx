@@ -1,8 +1,8 @@
 "use client"
 
 import { useRef } from "react"
-import type { Department, Incident, Point, Responder, Slot } from "@/lib/types"
-import { PLACES, VENUE } from "@/lib/venue"
+import type { Department, Incident, Point, Responder, Slot } from "@/mvp/lib/types"
+import { PLACES, VENUE } from "@/mvp/lib/venue"
 
 export const DEPT_COLOR: Record<Department, string> = {
   EMS: "var(--ems)",
