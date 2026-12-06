@@ -1,9 +1,9 @@
 import { test } from "node:test"
 import assert from "node:assert/strict"
-import { assign, planDispatch, walkMeters } from "../lib/routing.ts"
-import { reducer, initialState } from "../lib/store.ts"
-import { SEED_ROSTER, incidentType } from "../lib/venue.ts"
-import type { Responder } from "../lib/types.ts"
+import { assign, planDispatch, walkMeters } from "../mvp/lib/routing.ts"
+import { reducer, initialState } from "../mvp/lib/store.ts"
+import { SEED_ROSTER, incidentType } from "../mvp/lib/venue.ts"
+import type { Responder } from "../mvp/lib/types.ts"
 
 const person = (id: string, x: number, y: number, quals: Responder["quals"], extra: Partial<Responder> = {}): Responder => ({
   id,

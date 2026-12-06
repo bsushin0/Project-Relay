@@ -1,0 +1,21 @@
+# XcodeGen spec. Run `xcodegen generate` in this folder to make Relay.xcodeproj.
+name: Relay
+options:
+  bundleIdPrefix: com.sushinbandha
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  Relay:
+    type: application
+    platform: iOS
+    sources: [Relay]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sushinbandha.relay
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.10"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Relay
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "Relay shares where you are with dispatch only while you're on duty, so the nearest person gets the call."
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
